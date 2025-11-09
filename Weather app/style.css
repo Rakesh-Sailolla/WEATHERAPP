@@ -1,0 +1,44 @@
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    text-align: center;
+    font-family: bold;
+}
+#could-icon{
+    font-size: 50px;
+    color: skyblue;
+}
+.humidity{
+    display: flex;
+    text-align: center;
+    gap: 6px;
+}
+.humidity h6{
+    margin-top: 2px;
+}
+.card{
+    background-color: powderblue;
+}
+.userinput{
+    text-align: center;
+    margin: 50px;
+}
+button{
+background-color: orange;
+color: #000;}
+#pressure-icon{
+}
+.pressure #pressure-icon{
+    
+}
+.sun{
+    display: flex;
+    gap: 6px;
+    
+}
+.card{
+    opacity: 0;
+}
